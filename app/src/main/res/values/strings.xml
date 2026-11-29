@@ -67,6 +67,7 @@
     <string name="avatar_remove_message">It will be deleted from the database. You can make a new one from any photo.</string>
     <string name="avatar_remove_yes">Remove</string>
     <string name="avatar_removed">Avatar removed</string>
+    <string name="press_back_again">Press back again to exit</string>
     <string name="nav_camera">Camera</string>
     <string name="nav_gallery">Album</string>
     <string name="win_minimize" translatable="false">—</string>

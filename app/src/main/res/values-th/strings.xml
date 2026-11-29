@@ -53,6 +53,7 @@
     <string name="avatar_remove_message">อวาตาร์จะถูกลบออกจากฐานข้อมูล สร้างใหม่ได้จากรูปไหนก็ได้</string>
     <string name="avatar_remove_yes">ลบ</string>
     <string name="avatar_removed">ลบอวาตาร์แล้ว</string>
+    <string name="press_back_again">กดย้อนกลับอีกครั้งเพื่อออกจากแอป</string>
     <string name="nav_camera">กล้อง</string>
     <string name="nav_gallery">อัลบั้ม</string>
 </resources>

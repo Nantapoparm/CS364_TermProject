@@ -7,19 +7,17 @@ import androidx.core.content.res.ResourcesCompat;
 
 import com.example.myapplication.R;
 
+/**
+ * Loads @font/pixel_font for views styled in code. The resource has a Thai version in
+ * res/font-th, so the font is read from the caller's context (which carries the current
+ * app language) rather than cached once for the whole process.
+ */
 public final class PixelFont {
-    private static Typeface regular;
-    private static Typeface bold;
-
     private PixelFont() {
     }
 
     public static Typeface get(Context context, boolean isBold) {
-        if (regular == null) {
-            Typeface family = ResourcesCompat.getFont(context.getApplicationContext(), R.font.pixel_font);
-            regular = Typeface.create(family, Typeface.NORMAL);
-            bold = Typeface.create(family, Typeface.BOLD);
-        }
-        return isBold ? bold : regular;
+        Typeface family = ResourcesCompat.getFont(context, R.font.pixel_font);
+        return Typeface.create(family, isBold ? Typeface.BOLD : Typeface.NORMAL);
     }
 }

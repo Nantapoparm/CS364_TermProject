@@ -132,7 +132,8 @@ app/src/main/java/com/example/myapplication/
 app/src/main/res/
 ├── layout/   activity_main, fragment_camera, fragment_gallery, item_memory, dialog_photo_viewer, dialog_avatar_cut
 ├── drawable/ กรอบหน้าต่าง ปุ่ม และไอคอนแบบเรโทร (vector / shape)
-├── font/     Silkscreen (หัวข้อ), Pixelify Sans (ข้อความ)
+├── font/     Silkscreen (หัวข้อ), Pixelify Sans (ข้อความ), TA 16 BIT (ภาษาไทย)
+├── font-th/  ใช้ TA 16 BIT แทนเมื่อแอปเป็นภาษาไทย
 └── raw/      ภาพตัวอย่าง 6 รูป (ใส่ลงฐานข้อมูลตอนติดตั้ง)
 ```
 
@@ -187,6 +188,7 @@ app/src/main/res/
 
 - ฟอนต์ [Silkscreen](https://github.com/googlefonts/silkscreen) และ [Pixelify Sans](https://github.com/eifetx/Pixelify-Sans) ใช้ภายใต้ SIL Open Font License 1.1 (ดูในโฟลเดอร์ [`licenses/`](licenses/))
   - Pixelify Sans ถูกแยกเป็นไฟล์ Regular / Bold และตัดตัวเลข 0–9 ออก เพื่อให้ตัวเลขแสดงด้วยฟอนต์ปกติของระบบ
+- ฟอนต์ภาษาไทย TA 16 BIT โดย Taweechai Assawarangsitsang (TA Font, 2020, [isamart2530.myportfolio.com](https://isamart2530.myportfolio.com/)) ใช้ภายใต้ [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) ไม่ได้แก้ไขไฟล์ฟอนต์
 - ภาพตัวอย่าง 6 รูปมาจากงานออกแบบ UI ของโปรเจกต์
 
 ## ผู้จัดทำ
