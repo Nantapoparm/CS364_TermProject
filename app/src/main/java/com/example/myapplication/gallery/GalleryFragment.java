@@ -96,7 +96,7 @@ public class GalleryFragment extends Fragment {
                 openViewer(memory);
             }
         });
-        layoutManager = new GridLayoutManager(requireContext(), gridMode ? 2 : 1);
+        layoutManager = new GridLayoutManager(requireContext(), spanCount());
         RecyclerView list = view.findViewById(R.id.memory_list);
         list.setLayoutManager(layoutManager);
         list.setAdapter(adapter);
@@ -133,6 +133,11 @@ public class GalleryFragment extends Fragment {
         outState.putBoolean(KEY_GRID, gridMode);
     }
 
+    /** Grid columns come from res/values/integers.xml (2 on phones, 3 on tablets in values-sw600dp). */
+    private int spanCount() {
+        return gridMode ? getResources().getInteger(R.integer.gallery_grid_columns) : 1;
+    }
+
     private void setFavoritesOnly(boolean favoritesOnly) {
         this.favoritesOnly = favoritesOnly;
         refresh();
@@ -140,7 +145,7 @@ public class GalleryFragment extends Fragment {
 
     private void setGridMode(boolean gridMode) {
         this.gridMode = gridMode;
-        layoutManager.setSpanCount(gridMode ? 2 : 1);
+        layoutManager.setSpanCount(spanCount());
         adapter.setGridMode(gridMode);
 
         toggleLayout.setImageResource(gridMode ? R.drawable.ic_grid : R.drawable.ic_list);

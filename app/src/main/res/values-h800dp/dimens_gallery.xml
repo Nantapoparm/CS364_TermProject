@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Album screen sizes for screens 800dp+ tall (Pixel 8 and up, and 4:3 tablets like 768x1024dp): the original design. -->
+<resources>
+    <dimen name="gal_screen_gutter">@dimen/screen_gutter</dimen>
+    <dimen name="gal_size_12">@dimen/size_12</dimen>
+    <dimen name="gal_size_14">@dimen/size_14</dimen>
+    <dimen name="gal_size_16">@dimen/size_16</dimen>
+    <dimen name="gal_size_26">@dimen/size_26</dimen>
+    <dimen name="gal_size_36">@dimen/size_36</dimen>
+    <dimen name="gal_size_38">@dimen/size_38</dimen>
+    <dimen name="gal_size_48">@dimen/size_48</dimen>
+    <dimen name="gal_space_10">@dimen/space_10</dimen>
+    <dimen name="gal_space_12">@dimen/space_12</dimen>
+    <dimen name="gal_space_14">@dimen/space_14</dimen>
+    <dimen name="gal_space_16">@dimen/space_16</dimen>
+    <dimen name="gal_space_4">@dimen/space_4</dimen>
+    <dimen name="gal_space_5">@dimen/space_5</dimen>
+    <dimen name="gal_space_7">@dimen/space_7</dimen>
+    <dimen name="gal_space_8">@dimen/space_8</dimen>
+    <dimen name="gal_space_9">@dimen/space_9</dimen>
+    <dimen name="gal_text_12">@dimen/text_12</dimen>
+    <dimen name="gal_text_13">@dimen/text_13</dimen>
+    <dimen name="gal_text_14">@dimen/text_14</dimen>
+    <dimen name="gal_text_16">@dimen/text_16</dimen>
+    <dimen name="gal_text_17">@dimen/text_17</dimen>
+    <dimen name="gal_text_28">@dimen/text_28</dimen>
+</resources>
