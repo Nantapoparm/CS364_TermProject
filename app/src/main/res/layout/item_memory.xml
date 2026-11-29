@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:padding="5dp">
+    android:padding="@dimen/space_5">
     <LinearLayout
         android:id="@+id/memory_card"
         android:layout_width="match_parent"
@@ -13,10 +13,10 @@
         android:focusable="true"
         android:foreground="?attr/selectableItemBackground"
         android:orientation="vertical"
-        android:paddingLeft="9dp"
-        android:paddingTop="9dp"
-        android:paddingRight="14dp"
-        android:paddingBottom="12dp">
+        android:paddingLeft="@dimen/space_9"
+        android:paddingTop="@dimen/space_9"
+        android:paddingRight="@dimen/space_14"
+        android:paddingBottom="@dimen/space_12">
         <androidx.constraintlayout.widget.ConstraintLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content">
@@ -35,16 +35,16 @@
 
             <FrameLayout
                 android:id="@+id/heart_badge"
-                android:layout_width="26dp"
-                android:layout_height="26dp"
-                android:layout_marginTop="8dp"
-                android:layout_marginEnd="8dp"
+                android:layout_width="@dimen/size_26"
+                android:layout_height="@dimen/size_26"
+                android:layout_marginTop="@dimen/space_8"
+                android:layout_marginEnd="@dimen/space_8"
                 android:background="@drawable/bg_box"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent">
                 <ImageView
-                    android:layout_width="16dp"
-                    android:layout_height="14dp"
+                    android:layout_width="@dimen/size_16"
+                    android:layout_height="@dimen/size_14"
                     android:layout_gravity="center"
                     android:importantForAccessibility="no"
                     android:src="@drawable/ic_pixel_heart" />
@@ -56,7 +56,7 @@
             style="@style/RetroCaption"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:textSize="12sp" />
+            android:layout_marginTop="@dimen/space_8"
+            android:textSize="@dimen/text_12" />
     </LinearLayout>
 </FrameLayout>
