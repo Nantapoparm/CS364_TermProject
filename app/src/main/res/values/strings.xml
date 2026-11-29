@@ -1,20 +1,20 @@
 <resources>
-    <string name="app_name" translatable="false">Pixel Snap</string>
-    <string name="camera_title" translatable="false">PIXEL SNAP</string>
+    <string name="app_name">Pixel Snap</string>
+    <string name="camera_title">PIXEL SNAP</string>
     <string name="camera_subtitle">Turn every day into pixels</string>
-    <string name="camera_window" translatable="false">camera.exe</string>
-    <string name="pixel_live" translatable="false">PIXEL LIVE</string>
+    <string name="camera_window">camera.exe</string>
+    <string name="pixel_live">PIXEL LIVE</string>
     <string name="pixel_size">Pixel size</string>
     <string name="pick_style">Pick your style</string>
-    <string name="bit_8" translatable="false">8 BIT</string>
-    <string name="bit_16" translatable="false">16 BIT</string>
-    <string name="bit_32" translatable="false">32 BIT</string>
+    <string name="bit_8">8 BIT</string>
+    <string name="bit_16">16 BIT</string>
+    <string name="bit_32">32 BIT</string>
     <string name="latest_photo">Latest</string>
     <string name="tap_to_shoot">Tap to shoot</string>
     <string name="switch_camera">Switch</string>
     <string name="shot_counter" translatable="false">%1$03d / %2$03d</string>
     <string name="zoom_level" translatable="false">%1$d×</string>
-    <string name="game_boy_short" translatable="false">GB</string>
+    <string name="game_boy_short">GB</string>
     <string name="game_boy_mode">Game Boy color mode</string>
     <string name="saved_to_album">Saved to album</string>
     <string name="album_full">Album is full</string>
@@ -27,7 +27,7 @@
     <string name="save_failed">Could not save the photo</string>
     <string name="gallery_title">MY ALBUM</string>
     <string name="gallery_subtitle">Little moments in a pixel world</string>
-    <string name="gallery_window" translatable="false">memories.folder</string>
+    <string name="gallery_window">memories.folder</string>
     <string name="tab_all">All %1$02d</string>
     <string name="tab_favorites">Liked %1$02d</string>
     <plurals name="gallery_footer_all">
@@ -54,7 +54,7 @@
     <string name="deleted">Photo deleted</string>
     <string name="delete_failed">Could not delete the photo</string>
     <string name="viewer_make_avatar">★ Make avatar</string>
-    <string name="avatar_window" translatable="false">avatar.cut</string>
+    <string name="avatar_window">avatar.cut</string>
     <string name="avatar_hint">Draw a loop around yourself</string>
     <string name="avatar_ready">Nice! Tap Use this, or draw again</string>
     <string name="avatar_too_small">Loop is too small, draw a bigger one</string>

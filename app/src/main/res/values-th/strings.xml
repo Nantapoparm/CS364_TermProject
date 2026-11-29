@@ -1,11 +1,21 @@
 <resources>
+    <string name="app_name">พิกเซลสแนป</string>
+    <string name="camera_title">พิกเซลสแนป</string>
+    <string name="camera_window">โปรแกรมกล้อง</string>
+    <string name="pixel_live">ภาพสด</string>
+    <string name="bit_8">8 บิต</string>
+    <string name="bit_16">16 บิต</string>
+    <string name="bit_32">32 บิต</string>
+    <string name="game_boy_short">เกมบอย</string>
+    <string name="gallery_window">โฟลเดอร์ความทรงจำ</string>
+    <string name="avatar_window">ตัดอวาตาร์</string>
     <string name="camera_subtitle">เปลี่ยนทุกวันให้เป็นพิกเซล</string>
     <string name="pixel_size">ขนาดพิกเซล</string>
     <string name="pick_style">เลือกสไตล์ของคุณ</string>
     <string name="latest_photo">ล่าสุด</string>
     <string name="tap_to_shoot">แตะเพื่อถ่าย</string>
     <string name="switch_camera">สลับ</string>
-    <string name="game_boy_mode">โหมดสี Game Boy</string>
+    <string name="game_boy_mode">โหมดสีเกมบอย</string>
     <string name="saved_to_album">บันทึกลงอัลบั้มแล้ว</string>
     <string name="album_full">อัลบั้มเต็มแล้ว</string>
     <string name="camera_permission_needed">ต้องอนุญาตให้ใช้กล้อง\nเพื่อถ่ายภาพพิกเซล</string>
