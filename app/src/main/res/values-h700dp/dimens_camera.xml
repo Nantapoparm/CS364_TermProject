@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Camera screen sizes for 700-799dp tall screens (e.g. 411x731dp): 85% of the Pixel 8 design. -->
+<resources>
+    <dimen name="cam_screen_gutter">@dimen/screen_gutter</dimen>
+    <dimen name="cam_size_10">8.5dp</dimen>
+    <dimen name="cam_size_22">18.5dp</dimen>
+    <dimen name="cam_size_36">30.5dp</dimen>
+    <dimen name="cam_size_38">32.5dp</dimen>
+    <dimen name="cam_size_44">37.5dp</dimen>
+    <dimen name="cam_size_46">39dp</dimen>
+    <dimen name="cam_size_48">41dp</dimen>
+    <dimen name="cam_size_52">44dp</dimen>
+    <dimen name="cam_size_84">71.5dp</dimen>
+    <dimen name="cam_space_10">8.5dp</dimen>
+    <dimen name="cam_space_12">10dp</dimen>
+    <dimen name="cam_space_13">11dp</dimen>
+    <dimen name="cam_space_14">12dp</dimen>
+    <dimen name="cam_space_15">13dp</dimen>
+    <dimen name="cam_space_16">13.5dp</dimen>
+    <dimen name="cam_space_18">15.5dp</dimen>
+    <dimen name="cam_space_22">18.5dp</dimen>
+    <dimen name="cam_space_4">3.5dp</dimen>
+    <dimen name="cam_space_5">4dp</dimen>
+    <dimen name="cam_space_56">47.5dp</dimen>
+    <dimen name="cam_space_6">5dp</dimen>
+    <dimen name="cam_space_68">58dp</dimen>
+    <dimen name="cam_space_8">7dp</dimen>
+    <dimen name="cam_space_9">7.5dp</dimen>
+    <dimen name="cam_text_12">10sp</dimen>
+    <dimen name="cam_text_13">11sp</dimen>
+    <dimen name="cam_text_14">12sp</dimen>
+    <dimen name="cam_text_16">13.5sp</dimen>
+    <dimen name="cam_text_28">24sp</dimen>
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Camera screen sizes for screens 800dp+ tall (Pixel 8 and up): the original design. -->
+<resources>
+    <dimen name="cam_screen_gutter">@dimen/screen_gutter</dimen>
+    <dimen name="cam_size_10">@dimen/size_10</dimen>
+    <dimen name="cam_size_22">@dimen/size_22</dimen>
+    <dimen name="cam_size_36">@dimen/size_36</dimen>
+    <dimen name="cam_size_38">@dimen/size_38</dimen>
+    <dimen name="cam_size_44">@dimen/size_44</dimen>
+    <dimen name="cam_size_46">@dimen/size_46</dimen>
+    <dimen name="cam_size_48">@dimen/size_48</dimen>
+    <dimen name="cam_size_52">@dimen/size_52</dimen>
+    <dimen name="cam_size_84">@dimen/size_84</dimen>
+    <dimen name="cam_space_10">@dimen/space_10</dimen>
+    <dimen name="cam_space_12">@dimen/space_12</dimen>
+    <dimen name="cam_space_13">@dimen/space_13</dimen>
+    <dimen name="cam_space_14">@dimen/space_14</dimen>
+    <dimen name="cam_space_15">@dimen/space_15</dimen>
+    <dimen name="cam_space_16">@dimen/space_16</dimen>
+    <dimen name="cam_space_18">@dimen/space_18</dimen>
+    <dimen name="cam_space_22">@dimen/space_22</dimen>
+    <dimen name="cam_space_4">@dimen/space_4</dimen>
+    <dimen name="cam_space_5">@dimen/space_5</dimen>
+    <dimen name="cam_space_56">@dimen/space_56</dimen>
+    <dimen name="cam_space_6">@dimen/space_6</dimen>
+    <dimen name="cam_space_68">@dimen/space_68</dimen>
+    <dimen name="cam_space_8">@dimen/space_8</dimen>
+    <dimen name="cam_space_9">@dimen/space_9</dimen>
+    <dimen name="cam_text_12">@dimen/text_12</dimen>
+    <dimen name="cam_text_13">@dimen/text_13</dimen>
+    <dimen name="cam_text_14">@dimen/text_14</dimen>
+    <dimen name="cam_text_16">@dimen/text_16</dimen>
+    <dimen name="cam_text_28">@dimen/text_28</dimen>
+</resources>
