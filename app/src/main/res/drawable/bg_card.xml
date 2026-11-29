@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:left="5dp" android:top="5dp">
+    <item android:left="@dimen/space_5" android:top="@dimen/space_5">
         <shape><solid android:color="@color/retro_card_shadow" /></shape>
     </item>
-    <item android:right="5dp" android:bottom="5dp">
+    <item android:right="@dimen/space_5" android:bottom="@dimen/space_5">
         <shape>
             <solid android:color="@color/retro_card" />
             <stroke android:width="@dimen/border" android:color="@color/retro_border" />

@@ -14,37 +14,37 @@
 
     <style name="PixelTitle">
         <item name="android:fontFamily">@font/silkscreen_bold</item>
-        <item name="android:textSize">28sp</item>
+        <item name="android:textSize">@dimen/text_28</item>
         <item name="android:textColor">@color/retro_text</item>
         <item name="android:includeFontPadding">false</item>
         <item name="android:maxLines">1</item>
     </style>
 
     <style name="RetroSubtitle">
-        <item name="android:textSize">14sp</item>
+        <item name="android:textSize">@dimen/text_14</item>
         <item name="android:textColor">@color/retro_text</item>
     </style>
 
     <style name="MonoLabel">
         <item name="android:fontFamily">@font/pixel_font</item>
-        <item name="android:textSize">12sp</item>
+        <item name="android:textSize">@dimen/text_12</item>
         <item name="android:textColor">@color/retro_text</item>
     </style>
 
     <style name="RetroCaption">
-        <item name="android:textSize">12sp</item>
+        <item name="android:textSize">@dimen/text_12</item>
         <item name="android:textColor">@color/retro_text</item>
     </style>
 
     <style name="BitButton">
         <item name="android:layout_width">0dp</item>
-        <item name="android:layout_height">46dp</item>
+        <item name="android:layout_height">@dimen/size_46</item>
         <item name="android:layout_weight">1</item>
         <item name="android:background">@drawable/bg_btn_retro</item>
         <item name="android:gravity">center</item>
         <item name="android:paddingRight">@dimen/button_shadow</item>
         <item name="android:paddingBottom">@dimen/button_shadow</item>
-        <item name="android:textSize">14sp</item>
+        <item name="android:textSize">@dimen/text_14</item>
         <item name="android:textStyle">bold</item>
         <item name="android:textColor">@color/retro_text</item>
         <item name="android:clickable">true</item>
@@ -54,8 +54,8 @@
     <style name="WindowControl">
         <item name="android:layout_width">wrap_content</item>
         <item name="android:layout_height">wrap_content</item>
-        <item name="android:layout_marginStart">14dp</item>
-        <item name="android:textSize">14sp</item>
+        <item name="android:layout_marginStart">@dimen/space_14</item>
+        <item name="android:textSize">@dimen/text_14</item>
         <item name="android:textColor">@color/retro_text</item>
         <item name="android:importantForAccessibility">no</item>
     </style>
