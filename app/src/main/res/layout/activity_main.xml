@@ -18,22 +18,22 @@
         android:layout_height="wrap_content"
         android:background="@drawable/bg_bottom_nav"
         android:orientation="horizontal"
-        android:paddingStart="16dp"
-        android:paddingTop="10dp"
-        android:paddingEnd="16dp"
-        android:paddingBottom="10dp">
+        android:paddingStart="@dimen/space_16"
+        android:paddingTop="@dimen/space_10"
+        android:paddingEnd="@dimen/space_16"
+        android:paddingBottom="@dimen/space_10">
         <LinearLayout
             android:id="@+id/btn_nav_camera"
             android:layout_width="0dp"
-            android:layout_height="50dp"
+            android:layout_height="@dimen/size_50"
             android:layout_weight="1"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center"
             android:orientation="horizontal">
             <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
+                android:layout_width="@dimen/size_24"
+                android:layout_height="@dimen/size_24"
                 android:importantForAccessibility="no"
                 android:src="@drawable/ic_camera" />
 
@@ -41,28 +41,28 @@
                 android:id="@+id/nav_camera_label"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
+                android:layout_marginStart="@dimen/space_10"
                 android:text="@string/nav_camera"
                 android:textColor="@color/retro_text"
-                android:textSize="14sp" />
+                android:textSize="@dimen/text_14" />
         </LinearLayout>
 
         <Space
-            android:layout_width="16dp"
+            android:layout_width="@dimen/size_16"
             android:layout_height="0dp" />
 
         <LinearLayout
             android:id="@+id/btn_nav_gallery"
             android:layout_width="0dp"
-            android:layout_height="50dp"
+            android:layout_height="@dimen/size_50"
             android:layout_weight="1"
             android:clickable="true"
             android:focusable="true"
             android:gravity="center"
             android:orientation="horizontal">
             <ImageView
-                android:layout_width="24dp"
-                android:layout_height="24dp"
+                android:layout_width="@dimen/size_24"
+                android:layout_height="@dimen/size_24"
                 android:importantForAccessibility="no"
                 android:src="@drawable/ic_image" />
 
@@ -70,10 +70,10 @@
                 android:id="@+id/nav_gallery_label"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginStart="10dp"
+                android:layout_marginStart="@dimen/space_10"
                 android:text="@string/nav_gallery"
                 android:textColor="@color/retro_text"
-                android:textSize="14sp" />
+                android:textSize="@dimen/text_14" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

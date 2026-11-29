@@ -16,16 +16,16 @@
         android:orientation="vertical"
         android:paddingLeft="@dimen/border"
         android:paddingTop="@dimen/border"
-        android:paddingRight="9dp"
-        android:paddingBottom="9dp">
+        android:paddingRight="@dimen/space_9"
+        android:paddingBottom="@dimen/space_9">
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="38dp"
+            android:layout_height="@dimen/size_38"
             android:background="@drawable/bg_window_titlebar"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="16dp"
-            android:paddingEnd="6dp"
+            android:paddingStart="@dimen/space_16"
+            android:paddingEnd="@dimen/space_6"
             android:paddingBottom="@dimen/border">
             <TextView
                 android:id="@+id/viewer_title"
@@ -33,25 +33,25 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:textColor="@color/retro_text"
-                android:textSize="13sp" />
+                android:textSize="@dimen/text_13" />
 
             <TextView
                 android:id="@+id/viewer_close"
-                android:layout_width="40dp"
+                android:layout_width="@dimen/size_40"
                 android:layout_height="match_parent"
                 android:background="?attr/selectableItemBackground"
                 android:contentDescription="@string/viewer_close"
                 android:gravity="center"
                 android:text="@string/win_close"
                 android:textColor="@color/retro_text"
-                android:textSize="16sp" />
+                android:textSize="@dimen/text_16" />
         </LinearLayout>
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:orientation="vertical"
-            android:padding="12dp">
+            android:padding="@dimen/space_12">
             <androidx.constraintlayout.widget.ConstraintLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content">
@@ -72,14 +72,14 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="12dp"
+                android:layout_marginTop="@dimen/space_12"
                 android:orientation="horizontal">
                 <TextView
                     android:id="@+id/viewer_like"
                     style="@style/BitButton" />
 
                 <Space
-                    android:layout_width="8dp"
+                    android:layout_width="@dimen/size_8"
                     android:layout_height="0dp" />
 
                 <TextView
@@ -88,7 +88,7 @@
                     android:text="@string/viewer_delete" />
 
                 <Space
-                    android:layout_width="8dp"
+                    android:layout_width="@dimen/size_8"
                     android:layout_height="0dp" />
 
                 <TextView
