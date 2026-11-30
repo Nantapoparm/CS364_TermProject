@@ -4,11 +4,14 @@ import android.content.Context;
 import android.content.res.Configuration;
 import android.graphics.Color;
 import android.os.Bundle;
+import android.os.SystemClock;
 import android.view.View;
 import android.widget.LinearLayout;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
+import androidx.activity.OnBackPressedCallback;
 import androidx.activity.SystemBarStyle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -28,6 +31,8 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Ho
     public static final String TAB_GALLERY = "gallery";
     private static final String KEY_TAB = "current_tab";
     private static final float MAX_FONT_SCALE = 1.3f;
+    /** The second Back press must come within this time to leave the app. */
+    private static final long EXIT_WINDOW_MS = 2000;
 
     private String currentTab = TAB_CAMERA;
 
@@ -35,6 +40,9 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Ho
     private LinearLayout navGallery;
     private TextView navCameraLabel;
     private TextView navGalleryLabel;
+
+    private long lastBackAt;
+    private Toast exitToast;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -55,11 +63,36 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Ho
         navGallery.setOnClickListener(v -> showTab(TAB_GALLERY));
 
         applySystemBarInsets(root);
+        guardBackExit();
 
         if (savedInstanceState != null) {
             currentTab = savedInstanceState.getString(KEY_TAB, TAB_CAMERA);
         }
         showTab(currentTab);
+    }
+
+    /**
+     * Back from the main screen would close the app, so the first press only shows a hint and
+     * the app closes on a second press within EXIT_WINDOW_MS. Waiting longer cancels it.
+     * Dialogs (photo viewer, avatar cut) handle Back themselves and close first.
+     */
+    private void guardBackExit() {
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                long now = SystemClock.uptimeMillis();
+                if (now - lastBackAt < EXIT_WINDOW_MS) {
+                    if (exitToast != null) exitToast.cancel();
+                    finish();
+                    return;
+                }
+                lastBackAt = now;
+                if (exitToast != null) exitToast.cancel();
+                exitToast = Toast.makeText(MainActivity.this, R.string.press_back_again,
+                        Toast.LENGTH_SHORT);
+                exitToast.show();
+            }
+        });
     }
 
     @Override

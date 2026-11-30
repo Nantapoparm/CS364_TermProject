@@ -64,9 +64,9 @@ public class MemoryAdapter extends ListAdapter<Memory, MemoryAdapter.ViewHolder>
         holder.image.setLayoutParams(lp);
 
         memory.loadInto(holder.image);
-        holder.date.setText(memory.formatDate());
+        holder.date.setText(memory.formatDate(holder.itemView.getContext()));
         holder.heart.setVisibility(memory.isFavorite() ? View.VISIBLE : View.GONE);
-        holder.card.setContentDescription(memory.formatDate()
+        holder.card.setContentDescription(memory.formatDate(holder.itemView.getContext())
                 + (memory.isFavorite() ? " ♥" : ""));
         holder.card.setOnClickListener(v -> listener.onMemoryClick(memory));
         holder.card.setOnLongClickListener(v -> {

@@ -1,5 +1,6 @@
 package com.example.myapplication.data;
 
+import android.content.Context;
 import android.graphics.Bitmap;
 import android.graphics.drawable.BitmapDrawable;
 import android.widget.ImageView;
@@ -16,8 +17,6 @@ import java.util.Locale;
 import java.util.Objects;
 
 public final class Memory {
-    private static final Locale DATE_LOCALE = Locale.ENGLISH;
-
     private static final int MAX_PIXEL_ART_WIDTH = 200;
 
     private final long id;
@@ -75,8 +74,10 @@ public final class Memory {
         }
     }
 
-    public String formatDate() {
-        return new SimpleDateFormat("d MMM · HH:mm", DATE_LOCALE).format(new Date(takenAt));
+    /** Month name follows the app language, e.g. "29 Nov" in English or "29 พ.ย." in Thai. */
+    public String formatDate(@NonNull Context context) {
+        Locale locale = context.getResources().getConfiguration().getLocales().get(0);
+        return new SimpleDateFormat("d MMM · HH:mm", locale).format(new Date(takenAt));
     }
 
     @Override

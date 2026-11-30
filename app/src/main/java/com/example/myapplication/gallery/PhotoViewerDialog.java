@@ -73,7 +73,7 @@ public class PhotoViewerDialog extends DialogFragment {
         ImageView image = view.findViewById(R.id.viewer_image);
         likeButton = view.findViewById(R.id.viewer_like);
 
-        title.setText(memory.formatDate());
+        title.setText(memory.formatDate(requireContext()));
         memory.loadInto(image, ImageView.ScaleType.FIT_CENTER, () -> matchImageRatio(image));
         showLike(memory.isFavorite());
 

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Album screen sizes for short screens (under 700dp tall, e.g. 360x640dp): 72% of the Pixel 8 design. -->
+<resources>
+    <dimen name="gal_screen_gutter">@dimen/screen_gutter</dimen>
+    <dimen name="gal_size_12">8.5dp</dimen>
+    <dimen name="gal_size_14">10dp</dimen>
+    <dimen name="gal_size_16">11.5dp</dimen>
+    <dimen name="gal_size_26">18.5dp</dimen>
+    <dimen name="gal_size_36">26dp</dimen>
+    <dimen name="gal_size_38">27.5dp</dimen>
+    <dimen name="gal_size_48">34.5dp</dimen>
+    <dimen name="gal_space_10">7dp</dimen>
+    <dimen name="gal_space_12">8.5dp</dimen>
+    <dimen name="gal_space_14">10dp</dimen>
+    <dimen name="gal_space_16">11.5dp</dimen>
+    <dimen name="gal_space_4">3dp</dimen>
+    <dimen name="gal_space_5">3.5dp</dimen>
+    <dimen name="gal_space_7">5dp</dimen>
+    <dimen name="gal_space_8">6dp</dimen>
+    <dimen name="gal_space_9">6.5dp</dimen>
+    <dimen name="gal_text_12">8.5sp</dimen>
+    <dimen name="gal_text_13">9.5sp</dimen>
+    <dimen name="gal_text_14">10sp</dimen>
+    <dimen name="gal_text_16">11.5sp</dimen>
+    <dimen name="gal_text_17">12sp</dimen>
+    <dimen name="gal_text_28">20sp</dimen>
+</resources>

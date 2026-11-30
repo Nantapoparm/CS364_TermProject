@@ -3,9 +3,9 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:paddingStart="@dimen/screen_gutter"
-    android:paddingTop="@dimen/space_16"
-    android:paddingEnd="@dimen/screen_gutter">
+    android:paddingStart="@dimen/gal_screen_gutter"
+    android:paddingTop="@dimen/gal_space_16"
+    android:paddingEnd="@dimen/gal_screen_gutter">
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
@@ -19,52 +19,54 @@
             <TextView
                 style="@style/PixelTitle"
                 android:layout_width="match_parent"
-                android:layout_height="@dimen/size_36"
-                android:autoSizeMaxTextSize="@dimen/text_28"
-                android:autoSizeMinTextSize="@dimen/text_16"
+                android:layout_height="@dimen/gal_size_36"
+                android:autoSizeMaxTextSize="@dimen/gal_text_28"
+                android:autoSizeMinTextSize="@dimen/gal_text_16"
                 android:autoSizeTextType="uniform"
                 android:gravity="center_vertical"
-                android:text="@string/gallery_title" />
+                android:text="@string/gallery_title"
+                android:textSize="@dimen/gal_text_28" />
 
             <TextView
                 style="@style/RetroSubtitle"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/space_4"
-                android:text="@string/gallery_subtitle" />
+                android:layout_marginTop="@dimen/gal_space_4"
+                android:text="@string/gallery_subtitle"
+                android:textSize="@dimen/gal_text_14" />
         </LinearLayout>
 
         <TextView
             android:id="@+id/album_count"
             style="@style/MonoLabel"
-            android:layout_width="@dimen/size_48"
-            android:layout_height="@dimen/size_48"
-            android:layout_marginStart="@dimen/space_12"
+            android:layout_width="@dimen/gal_size_48"
+            android:layout_height="@dimen/gal_size_48"
+            android:layout_marginStart="@dimen/gal_space_12"
             android:background="@drawable/bg_header_badge"
             android:gravity="center"
-            android:textSize="@dimen/text_17" />
+            android:textSize="@dimen/gal_text_17" />
     </LinearLayout>
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="0dp"
-        android:layout_marginTop="@dimen/space_16"
-        android:layout_marginBottom="@dimen/space_10"
+        android:layout_marginTop="@dimen/gal_space_16"
+        android:layout_marginBottom="@dimen/gal_space_10"
         android:layout_weight="1"
         android:background="@drawable/bg_window"
         android:orientation="vertical"
         android:paddingLeft="@dimen/border"
         android:paddingTop="@dimen/border"
-        android:paddingRight="@dimen/space_9"
-        android:paddingBottom="@dimen/space_9">
+        android:paddingRight="@dimen/gal_space_9"
+        android:paddingBottom="@dimen/gal_space_9">
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="@dimen/size_38"
+            android:layout_height="@dimen/gal_size_38"
             android:background="@drawable/bg_window_titlebar"
             android:gravity="center_vertical"
             android:orientation="horizontal"
-            android:paddingStart="@dimen/space_16"
-            android:paddingEnd="@dimen/space_16"
+            android:paddingStart="@dimen/gal_space_16"
+            android:paddingEnd="@dimen/gal_space_16"
             android:paddingBottom="@dimen/border">
             <TextView
                 style="@style/MonoLabel"
@@ -72,11 +74,11 @@
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
                 android:text="@string/gallery_window"
-                android:textSize="@dimen/text_13" />
+                android:textSize="@dimen/gal_text_13" />
 
-            <TextView style="@style/WindowControl" android:text="@string/win_minimize" />
-            <TextView style="@style/WindowControl" android:text="@string/win_maximize" />
-            <TextView style="@style/WindowControl" android:text="@string/win_close" />
+            <TextView style="@style/WindowControl" android:text="@string/win_minimize" android:layout_marginStart="@dimen/gal_space_14" android:textSize="@dimen/gal_text_14" />
+            <TextView style="@style/WindowControl" android:text="@string/win_maximize" android:layout_marginStart="@dimen/gal_space_14" android:textSize="@dimen/gal_text_14" />
+            <TextView style="@style/WindowControl" android:text="@string/win_close" android:layout_marginStart="@dimen/gal_space_14" android:textSize="@dimen/gal_text_14" />
         </LinearLayout>
 
         <LinearLayout
@@ -84,10 +86,10 @@
             android:layout_height="0dp"
             android:layout_weight="1"
             android:orientation="vertical"
-            android:paddingStart="@dimen/space_12"
-            android:paddingTop="@dimen/space_12"
-            android:paddingEnd="@dimen/space_12"
-            android:paddingBottom="@dimen/space_8">
+            android:paddingStart="@dimen/gal_space_12"
+            android:paddingTop="@dimen/gal_space_12"
+            android:paddingEnd="@dimen/gal_space_12"
+            android:paddingBottom="@dimen/gal_space_8">
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
@@ -96,46 +98,46 @@
                 <TextView
                     android:id="@+id/tab_all"
                     android:layout_width="0dp"
-                    android:layout_height="@dimen/size_38"
+                    android:layout_height="@dimen/gal_size_38"
                     android:layout_weight="1"
                     android:background="@drawable/bg_tab"
                     android:gravity="center_vertical"
-                    android:paddingStart="@dimen/space_12"
-                    android:paddingEnd="@dimen/space_8"
+                    android:paddingStart="@dimen/gal_space_12"
+                    android:paddingEnd="@dimen/gal_space_8"
                     android:textColor="@color/retro_text"
-                    android:textSize="@dimen/text_13" />
+                    android:textSize="@dimen/gal_text_13" />
 
                 <Space
-                    android:layout_width="@dimen/size_12"
+                    android:layout_width="@dimen/gal_size_12"
                     android:layout_height="0dp" />
 
                 <TextView
                     android:id="@+id/tab_favorites"
                     android:layout_width="0dp"
-                    android:layout_height="@dimen/size_38"
+                    android:layout_height="@dimen/gal_size_38"
                     android:layout_weight="1"
                     android:background="@drawable/bg_tab"
                     android:gravity="center_vertical"
-                    android:paddingStart="@dimen/space_12"
-                    android:paddingEnd="@dimen/space_8"
+                    android:paddingStart="@dimen/gal_space_12"
+                    android:paddingEnd="@dimen/gal_space_8"
                     android:textColor="@color/retro_text"
-                    android:textSize="@dimen/text_13" />
+                    android:textSize="@dimen/gal_text_13" />
 
                 <ImageView
                     android:id="@+id/btn_toggle_layout"
-                    android:layout_width="@dimen/size_38"
-                    android:layout_height="@dimen/size_38"
-                    android:layout_marginStart="@dimen/space_12"
+                    android:layout_width="@dimen/gal_size_38"
+                    android:layout_height="@dimen/gal_size_38"
+                    android:layout_marginStart="@dimen/gal_space_12"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:contentDescription="@string/toggle_layout"
-                    android:padding="@dimen/space_7"
+                    android:padding="@dimen/gal_space_7"
                     android:src="@drawable/ic_grid" />
             </LinearLayout>
 
             <FrameLayout
                 android:layout_width="match_parent"
                 android:layout_height="0dp"
-                android:layout_marginTop="@dimen/space_12"
+                android:layout_marginTop="@dimen/gal_space_12"
                 android:layout_weight="1">
                 <androidx.recyclerview.widget.RecyclerView
                     android:id="@+id/memory_list"
@@ -151,10 +153,10 @@
                     android:layout_height="wrap_content"
                     android:layout_gravity="center"
                     android:gravity="center"
-                    android:lineSpacingExtra="@dimen/space_4"
+                    android:lineSpacingExtra="@dimen/gal_space_4"
                     android:text="@string/gallery_empty_fav"
                     android:textColor="@color/retro_text_muted"
-                    android:textSize="@dimen/text_13"
+                    android:textSize="@dimen/gal_text_13"
                     android:visibility="gone" />
 
                 <com.example.myapplication.ui.AvatarView
@@ -168,10 +170,10 @@
                 android:id="@+id/gallery_footer"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="@dimen/space_8"
+                android:layout_marginTop="@dimen/gal_space_8"
                 android:gravity="center"
                 android:textColor="@color/retro_text_muted"
-                android:textSize="@dimen/text_12" />
+                android:textSize="@dimen/gal_text_12" />
         </LinearLayout>
     </LinearLayout>
 </LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Album screen sizes for tall tablets held upright (e.g. 800x1280dp): 135% of the Pixel 8 design so controls are not tiny on the big screen. -->
+<resources>
+    <dimen name="gal_screen_gutter">40dp</dimen>
+    <dimen name="gal_size_12">16dp</dimen>
+    <dimen name="gal_size_14">19dp</dimen>
+    <dimen name="gal_size_16">21.5dp</dimen>
+    <dimen name="gal_size_26">35dp</dimen>
+    <dimen name="gal_size_36">48.5dp</dimen>
+    <dimen name="gal_size_38">51.5dp</dimen>
+    <dimen name="gal_size_48">65dp</dimen>
+    <dimen name="gal_space_10">13.5dp</dimen>
+    <dimen name="gal_space_12">16dp</dimen>
+    <dimen name="gal_space_14">19dp</dimen>
+    <dimen name="gal_space_16">21.5dp</dimen>
+    <dimen name="gal_space_4">5.5dp</dimen>
+    <dimen name="gal_space_5">7dp</dimen>
+    <dimen name="gal_space_7">9.5dp</dimen>
+    <dimen name="gal_space_8">11dp</dimen>
+    <dimen name="gal_space_9">12dp</dimen>
+    <dimen name="gal_text_12">16sp</dimen>
+    <dimen name="gal_text_13">17.5sp</dimen>
+    <dimen name="gal_text_14">19sp</dimen>
+    <dimen name="gal_text_16">21.5sp</dimen>
+    <dimen name="gal_text_17">23sp</dimen>
+    <dimen name="gal_text_28">38sp</dimen>
+</resources>

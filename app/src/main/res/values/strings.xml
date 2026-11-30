@@ -12,8 +12,8 @@
     <string name="latest_photo">Latest</string>
     <string name="tap_to_shoot">Tap to shoot</string>
     <string name="switch_camera">Switch</string>
-    <string name="shot_counter">%1$03d / %2$03d</string>
-    <string name="zoom_level">%1$d×</string>
+    <string name="shot_counter" translatable="false">%1$03d / %2$03d</string>
+    <string name="zoom_level" translatable="false">%1$d×</string>
     <string name="game_boy_short">GB</string>
     <string name="game_boy_mode">Game Boy color mode</string>
     <string name="saved_to_album">Saved to album</string>
@@ -67,9 +67,10 @@
     <string name="avatar_remove_message">It will be deleted from the database. You can make a new one from any photo.</string>
     <string name="avatar_remove_yes">Remove</string>
     <string name="avatar_removed">Avatar removed</string>
+    <string name="press_back_again">Press back again to exit</string>
     <string name="nav_camera">Camera</string>
     <string name="nav_gallery">Album</string>
-    <string name="win_minimize">—</string>
-    <string name="win_maximize">□</string>
-    <string name="win_close">×</string>
+    <string name="win_minimize" translatable="false">—</string>
+    <string name="win_maximize" translatable="false">□</string>
+    <string name="win_close" translatable="false">×</string>
 </resources>
