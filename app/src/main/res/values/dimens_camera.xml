@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Camera screen sizes for short screens (under 700dp tall, e.g. 360x640dp): 72% of the Pixel 8 design, so the viewfinder keeps its share of the screen. -->
 <resources>
     <dimen name="cam_screen_gutter">@dimen/screen_gutter</dimen>
     <dimen name="cam_size_10">7dp</dimen>

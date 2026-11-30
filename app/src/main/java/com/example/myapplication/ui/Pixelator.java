@@ -52,10 +52,8 @@ public final class Pixelator {
 
     public static final Style STYLE_32_BIT = new Style(96, PALETTE_33, 68);
 
-    /** The four greens of the original Game Boy screen, darkest first. */
     private static final int[] GAME_BOY = {0xFF0F380F, 0xFF306230, 0xFF8BAC0F, 0xFF9BBC0F};
 
-    /** 4×4 Bayer matrix (values 0..15) for ordered dithering between the four greens. */
     private static final int[] BAYER_4 = {
             0, 8, 2, 10,
             12, 4, 14, 6,
@@ -224,12 +222,6 @@ public final class Pixelator {
         }
     }
 
-    /**
-     * Game Boy mode: colour is ignored and each pixel is mapped by brightness onto the four
-     * greens. A Bayer pattern nudges the brightness first so smooth gradients (sky, cheeks)
-     * become a checker of two neighbouring greens instead of hard bands. No despeckle here,
-     * because it would erase the single dither dots on purpose.
-     */
     private void gameBoyColors(int[] px, int w, int h, Style style) {
         int n = w * h;
         smallLuma = ensure(smallLuma, n);
@@ -242,7 +234,6 @@ public final class Pixelator {
                 int l = (((c >> 16) & 0xFF) * 299 + ((c >> 8) & 0xFF) * 587 + (c & 0xFF) * 114) / 1000;
                 smallLuma[i] = l;
 
-                // Bayer offset spans one band (256 / 4 = 64): -30 .. +30.
                 int v = clamp(contrast(l) + BAYER_4[(y & 3) * 4 + (x & 3)] * 4 - 30);
                 px[i] = GAME_BOY[Math.min(3, v >> 6)];
                 outline[i] = false;

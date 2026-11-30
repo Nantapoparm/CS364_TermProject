@@ -16,16 +16,11 @@ import android.view.View;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 
-/**
- * Shows a small pixel photo enlarged and lets the user draw a loop around a person with a finger.
- * Lifting the finger closes the loop; {@link #cutOut()} returns only the pixels inside it.
- */
 public class LassoCutView extends View {
     public interface OnLassoListener {
         void onLassoChanged(boolean closed);
     }
 
-    /** Fewer pixels than this means a tap or a straight line, not a real loop. */
     private static final int MIN_PIXELS = 30;
     private static final int MIN_SIDE = 5;
 
@@ -148,7 +143,7 @@ public class LassoCutView extends View {
             case MotionEvent.ACTION_UP:
                 if (!drawing) return false;
                 path.lineTo(x, y);
-                path.close(); // join back to where the finger started
+                path.close();
                 drawing = false;
                 closed = true;
                 invalidate();
@@ -168,11 +163,6 @@ public class LassoCutView extends View {
         return super.performClick();
     }
 
-    /**
-     * Fills the loop onto a mask the same size as the small photo, so the edge follows the
-     * pixel grid, then keeps only the pixels inside and crops to the smallest box around them.
-     * Returns null if no loop is drawn or the loop is too small.
-     */
     @Nullable
     public Bitmap cutOut() {
         if (image == null || !closed) return null;

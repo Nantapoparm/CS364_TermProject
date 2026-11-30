@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Camera screen sizes for tall tablets held upright (600dp+ short side, 1200dp+ tall, e.g. 800x1280dp): 135% of the Pixel 8 design so controls are not tiny on the big screen. -->
 <resources>
     <dimen name="cam_screen_gutter">40dp</dimen>
     <dimen name="cam_size_10">13.5dp</dimen>

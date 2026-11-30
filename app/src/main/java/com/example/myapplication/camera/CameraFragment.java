@@ -360,7 +360,6 @@ public class CameraFragment extends Fragment {
         }
     }
 
-    /** Toggles the 4-green Game Boy palette; works together with any 8/16/32 BIT size. */
     private void setGameBoy(boolean on) {
         gameBoy = on;
         gameBoyButton.setSelected(on);
@@ -441,7 +440,6 @@ public class CameraFragment extends Fragment {
         }
     }
 
-    /** Loads the short 8-bit "ding" once so each shot plays it without delay. */
     private void loadShutterSound() {
         AudioAttributes attributes = new AudioAttributes.Builder()
                 .setUsage(AudioAttributes.USAGE_GAME)

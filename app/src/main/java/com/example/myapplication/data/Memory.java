@@ -74,7 +74,6 @@ public final class Memory {
         }
     }
 
-    /** Month name follows the app language, e.g. "29 Nov" in English or "29 พ.ย." in Thai. */
     public String formatDate(@NonNull Context context) {
         Locale locale = context.getResources().getConfiguration().getLocales().get(0);
         return new SimpleDateFormat("d MMM · HH:mm", locale).format(new Date(takenAt));

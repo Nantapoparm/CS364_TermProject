@@ -31,7 +31,6 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Ho
     public static final String TAB_GALLERY = "gallery";
     private static final String KEY_TAB = "current_tab";
     private static final float MAX_FONT_SCALE = 1.3f;
-    /** The second Back press must come within this time to leave the app. */
     private static final long EXIT_WINDOW_MS = 2000;
 
     private String currentTab = TAB_CAMERA;
@@ -71,11 +70,6 @@ public class MainActivity extends AppCompatActivity implements CameraFragment.Ho
         showTab(currentTab);
     }
 
-    /**
-     * Back from the main screen would close the app, so the first press only shows a hint and
-     * the app closes on a second press within EXIT_WINDOW_MS. Waiting longer cancels it.
-     * Dialogs (photo viewer, avatar cut) handle Back themselves and close first.
-     */
     private void guardBackExit() {
         getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
             @Override

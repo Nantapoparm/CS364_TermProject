@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Camera screen sizes for screens 800dp+ tall (Pixel 8 and up): the original design. -->
 <resources>
     <dimen name="cam_screen_gutter">@dimen/screen_gutter</dimen>
     <dimen name="cam_size_10">@dimen/size_10</dimen>

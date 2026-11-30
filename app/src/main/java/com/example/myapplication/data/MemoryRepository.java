@@ -232,7 +232,6 @@ public final class MemoryRepository {
         });
     }
 
-    /** The newest avatar, or null if none has been made yet. */
     @MainThread
     @Nullable
     public Avatar getAvatar() {
@@ -256,7 +255,6 @@ public final class MemoryRepository {
         });
     }
 
-    /** Deletes one avatar; the next newest one (if any) takes its place. */
     @MainThread
     public void deleteAvatar(long id, @NonNull Callback<Boolean> callback) {
         dbExecutor.execute(() -> {

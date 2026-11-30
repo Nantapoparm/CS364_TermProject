@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Album screen sizes for short screens (under 700dp tall, e.g. 360x640dp): 72% of the Pixel 8 design. -->
 <resources>
     <dimen name="gal_screen_gutter">@dimen/screen_gutter</dimen>
     <dimen name="gal_size_12">8.5dp</dimen>

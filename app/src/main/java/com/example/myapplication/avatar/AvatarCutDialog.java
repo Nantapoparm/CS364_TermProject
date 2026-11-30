@@ -21,10 +21,8 @@ import com.example.myapplication.ui.AvatarSprite;
 import com.example.myapplication.ui.LassoCutView;
 import com.example.myapplication.ui.Pixelator;
 
-/** Cut a person out of an album photo with a finger loop and save it as the album's walking avatar. */
 public class AvatarCutDialog extends DialogFragment {
     private static final String ARG_ID = "memory_id";
-    /** Sample photos are full-size JPEGs; shrink them to about the size of a 16 BIT pixel photo. */
     private static final int MAX_WORK_WIDTH = 200;
     private static final int WORK_WIDTH = 64;
 

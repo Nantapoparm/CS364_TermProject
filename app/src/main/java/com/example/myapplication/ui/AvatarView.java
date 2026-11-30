@@ -17,17 +17,6 @@ import com.example.myapplication.data.Avatar;
 
 import java.util.Random;
 
-/**
- * Transparent layer over the album where the chibi avatar walks along the bottom edge.
- * Touches that miss the avatar return false, so they fall through to the photo cards below.
- *
- * <pre>
- * WALK ⇄ IDLE (stands still for a moment)
- *   │ tapped
- *   ▼
- * JUMP ──done──▶ WALK
- * </pre>
- */
 public class AvatarView extends View {
     public interface Listener {
         void onAvatarJump();
@@ -37,14 +26,13 @@ public class AvatarView extends View {
 
     private enum State {WALK, IDLE, JUMP}
 
-    /** About 12 frames per second, like an old handheld game. */
     private static final long FRAME_MS = 83;
     private static final int PIXEL_DP = 3;
 
     private static final int CROUCH_TICKS = 2;
     private static final int AIR_TICKS = 8;
     private static final int LAND_TICKS = 2;
-    private static final int JUMP_HEIGHT = 16; // in sprite pixels
+    private static final int JUMP_HEIGHT = 16;
 
     private final Paint paint = new Paint();
     private final Random random = new Random();
@@ -64,7 +52,6 @@ public class AvatarView extends View {
     private int stateLength;
     private int walkFrame;
     private boolean facingRight = true;
-    /** Center of the feet in view pixels; negative until the first frame places it. */
     private float footX = -1;
 
     private boolean attached;
@@ -105,7 +92,6 @@ public class AvatarView extends View {
         this.listener = listener;
     }
 
-    /** Shows the given avatar (or hides the layer when null). Same avatar again keeps walking as is. */
     public void setAvatar(@Nullable Avatar avatar) {
         long id = avatar == null ? -1 : avatar.getId();
         if (id == avatarId) return;
@@ -132,7 +118,6 @@ public class AvatarView extends View {
         super.onDetachedFromWindow();
     }
 
-    /** False when the album tab is hidden or the screen is off, so the animation stops and saves battery. */
     @Override
     public void onVisibilityAggregated(boolean isVisible) {
         super.onVisibilityAggregated(isVisible);
@@ -205,7 +190,6 @@ public class AvatarView extends View {
         }
     }
 
-    /** Height above the ground in view pixels: a parabola while in the air. */
     private float jumpLift() {
         if (state != State.JUMP) return 0;
         float t = (ticks - CROUCH_TICKS) / (float) AIR_TICKS;
@@ -257,7 +241,6 @@ public class AvatarView extends View {
         }
     }
 
-    /** A tap makes the avatar jump. */
     @Override
     public boolean performClick() {
         super.performClick();

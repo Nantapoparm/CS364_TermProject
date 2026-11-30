@@ -133,7 +133,6 @@ public class GalleryFragment extends Fragment {
         outState.putBoolean(KEY_GRID, gridMode);
     }
 
-    /** Grid columns come from res/values/integers.xml (2 on phones, 3 on tablets in values-sw600dp). */
     private int spanCount() {
         return gridMode ? getResources().getInteger(R.integer.gallery_grid_columns) : 1;
     }
@@ -167,7 +166,6 @@ public class GalleryFragment extends Fragment {
         });
     }
 
-    /** Same 8-bit "ding" as the camera shutter, played when the avatar jumps. */
     private void loadDing() {
         AudioAttributes attributes = new AudioAttributes.Builder()
                 .setUsage(AudioAttributes.USAGE_GAME)

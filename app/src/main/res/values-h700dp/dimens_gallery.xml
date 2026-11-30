@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Album screen sizes for 700-799dp tall screens (e.g. 411x731dp): 85% of the Pixel 8 design. -->
 <resources>
     <dimen name="gal_screen_gutter">@dimen/screen_gutter</dimen>
     <dimen name="gal_size_12">10dp</dimen>

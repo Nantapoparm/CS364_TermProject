@@ -7,7 +7,6 @@
     <dimen name="border_thin">2dp</dimen>
     <dimen name="grid_cell">24dp</dimen>
 
-    <!-- Sizes: views, icons and vector drawables -->
     <dimen name="size_8">8dp</dimen>
     <dimen name="size_10">10dp</dimen>
     <dimen name="size_12">12dp</dimen>
@@ -29,7 +28,6 @@
     <dimen name="size_108">108dp</dimen>
     <dimen name="size_420">420dp</dimen>
 
-    <!-- Spacing: margins, paddings and offsets -->
     <dimen name="space_4">4dp</dimen>
     <dimen name="space_5">5dp</dimen>
     <dimen name="space_6">6dp</dimen>
@@ -47,7 +45,6 @@
     <dimen name="space_56">56dp</dimen>
     <dimen name="space_68">68dp</dimen>
 
-    <!-- Text sizes -->
     <dimen name="text_12">12sp</dimen>
     <dimen name="text_13">13sp</dimen>
     <dimen name="text_14">14sp</dimen>

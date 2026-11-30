@@ -4,25 +4,16 @@ import android.graphics.Bitmap;
 
 import androidx.annotation.NonNull;
 
-/**
- * Turns a cut-out photo into a chibi sprite: the cut-out becomes a big head/body,
- * short pixel legs are drawn by code, and every frame gets a 1-pixel dark outline.
- * All frames face right and are built once up front; the view mirrors them to face left.
- */
 public final class AvatarSprite {
     private static final int BODY_HEIGHT = 22;
     private static final int MAX_BODY_WIDTH = 26;
     private static final int LEG_LENGTH = 5;
-    /** Free space on each side of the body so swinging legs fit in the frame. */
     private static final int SIDE_PAD = 3;
     private static final int OUTLINE = 0xFF2B1E1A;
 
-    /** Walk cycle: /\ → || (bounce up) → \/ → || (bounce up). */
     public final Bitmap[] walk = new Bitmap[4];
     public final Bitmap idle;
-    /** Crouching before a jump and when landing: shorter and wider. */
     public final Bitmap squash;
-    /** In the air: taller and thinner. */
     public final Bitmap stretch;
 
     private final int frontLeg;
@@ -55,11 +46,6 @@ public final class AvatarSprite {
         stretch = frame(tall, LEG_LENGTH, 0, -1, 1);
     }
 
-    /**
-     * Draws one frame: body on top, two 2-pixel-wide legs underneath, then an outline.
-     * {@code lift} raises the body by 1 pixel (legs get longer so feet stay on the ground).
-     * {@code frontDx}/{@code backDx} are how far each foot swings forward (+) or back (-).
-     */
     private Bitmap frame(Bitmap body, int legLength, int lift, int frontDx, int backDx) {
         int bw = body.getWidth(), bh = body.getHeight();
         int innerW = bw + SIDE_PAD * 2;
@@ -111,7 +97,7 @@ public final class AvatarSprite {
             int c = foot ? OUTLINE : color;
             set(px, w, x, y, c);
             set(px, w, x + 1, y, c);
-            if (foot) set(px, w, x + 2, y, OUTLINE); // shoe tip points forward
+            if (foot) set(px, w, x + 2, y, OUTLINE);
         }
     }
 
@@ -119,7 +105,6 @@ public final class AvatarSprite {
         if (x >= 0 && x < w && y >= 0 && y < px.length / w) px[y * w + x] = c;
     }
 
-    /** Every empty pixel that touches a filled one (up/down/left/right) becomes dark outline. */
     private static void addOutline(int[] px, int w, int h) {
         boolean[] edge = new boolean[w * h];
         for (int y = 0; y < h; y++) {
@@ -135,7 +120,6 @@ public final class AvatarSprite {
         }
     }
 
-    /** Average colour of the bottom two rows, e.g. the shirt or trousers. */
     private static int bottomColor(Bitmap body) {
         int bw = body.getWidth(), bh = body.getHeight();
         long r = 0, g = 0, b = 0;

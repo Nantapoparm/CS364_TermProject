@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Tablets: one more column so the photo cards are not oversized. -->
 <resources>
     <integer name="gallery_grid_columns">3</integer>
 </resources>

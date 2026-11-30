@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Album screen sizes for screens 800dp+ tall (Pixel 8 and up, and 4:3 tablets like 768x1024dp): the original design. -->
 <resources>
     <dimen name="gal_screen_gutter">@dimen/screen_gutter</dimen>
     <dimen name="gal_size_12">@dimen/size_12</dimen>

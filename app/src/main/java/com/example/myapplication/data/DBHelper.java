@@ -46,7 +46,6 @@ public class DBHelper extends SQLiteOpenHelper {
     private static final String SQL_CREATE_INDEX =
             "CREATE INDEX " + INDEX_TAKEN_AT + " ON " + TABLE_MEMORIES + " (" + COL_TAKEN_AT + " DESC)";
 
-    /** One cut-out avatar. If its source photo is deleted, memory_id becomes NULL and the avatar stays. */
     private static final String SQL_CREATE_AVATARS =
             "CREATE TABLE " + TABLE_AVATARS + " ("
                     + COL_ID + " INTEGER PRIMARY KEY AUTOINCREMENT, "
@@ -73,7 +72,6 @@ public class DBHelper extends SQLiteOpenHelper {
     @Override
     public void onConfigure(SQLiteDatabase db) {
         super.onConfigure(db);
-        // SQLite leaves foreign keys off by default; ON DELETE SET NULL needs them on.
         db.setForeignKeyConstraintsEnabled(true);
     }
 
