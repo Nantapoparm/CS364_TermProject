@@ -26,7 +26,6 @@ android {
         }
     }
     androidResources {
-        // Lists English + Thai in Settings > Apps > Pixel Snap > Language (Android 13+)
         generateLocaleConfig true
     }
     compileOptions {
