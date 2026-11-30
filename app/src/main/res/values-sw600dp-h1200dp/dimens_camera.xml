@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Camera screen sizes for tall tablets held upright (600dp+ short side, 1200dp+ tall, e.g. 800x1280dp): 135% of the Pixel 8 design so controls are not tiny on the big screen. -->
+<resources>
+    <dimen name="cam_screen_gutter">40dp</dimen>
+    <dimen name="cam_size_10">13.5dp</dimen>
+    <dimen name="cam_size_22">29.5dp</dimen>
+    <dimen name="cam_size_36">48.5dp</dimen>
+    <dimen name="cam_size_38">51.5dp</dimen>
+    <dimen name="cam_size_44">59.5dp</dimen>
+    <dimen name="cam_size_46">62dp</dimen>
+    <dimen name="cam_size_48">65dp</dimen>
+    <dimen name="cam_size_52">70dp</dimen>
+    <dimen name="cam_size_84">113.5dp</dimen>
+    <dimen name="cam_space_10">13.5dp</dimen>
+    <dimen name="cam_space_12">16dp</dimen>
+    <dimen name="cam_space_13">17.5dp</dimen>
+    <dimen name="cam_space_14">19dp</dimen>
+    <dimen name="cam_space_15">20dp</dimen>
+    <dimen name="cam_space_16">21.5dp</dimen>
+    <dimen name="cam_space_18">24.5dp</dimen>
+    <dimen name="cam_space_22">29.5dp</dimen>
+    <dimen name="cam_space_4">5.5dp</dimen>
+    <dimen name="cam_space_5">7dp</dimen>
+    <dimen name="cam_space_56">75.5dp</dimen>
+    <dimen name="cam_space_6">8dp</dimen>
+    <dimen name="cam_space_68">92dp</dimen>
+    <dimen name="cam_space_8">11dp</dimen>
+    <dimen name="cam_space_9">12dp</dimen>
+    <dimen name="cam_text_12">16sp</dimen>
+    <dimen name="cam_text_13">17.5sp</dimen>
+    <dimen name="cam_text_14">19sp</dimen>
+    <dimen name="cam_text_16">21.5sp</dimen>
+    <dimen name="cam_text_28">38sp</dimen>
+</resources>

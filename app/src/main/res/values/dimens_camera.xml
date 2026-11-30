@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Camera screen sizes for short screens (under 700dp tall, e.g. 360x640dp): 72% of the Pixel 8 design, so the viewfinder keeps its share of the screen. -->
+<resources>
+    <dimen name="cam_screen_gutter">@dimen/screen_gutter</dimen>
+    <dimen name="cam_size_10">7dp</dimen>
+    <dimen name="cam_size_22">16dp</dimen>
+    <dimen name="cam_size_36">26dp</dimen>
+    <dimen name="cam_size_38">27.5dp</dimen>
+    <dimen name="cam_size_44">31.5dp</dimen>
+    <dimen name="cam_size_46">33dp</dimen>
+    <dimen name="cam_size_48">34.5dp</dimen>
+    <dimen name="cam_size_52">37.5dp</dimen>
+    <dimen name="cam_size_84">60.5dp</dimen>
+    <dimen name="cam_space_10">7dp</dimen>
+    <dimen name="cam_space_12">8.5dp</dimen>
+    <dimen name="cam_space_13">9.5dp</dimen>
+    <dimen name="cam_space_14">10dp</dimen>
+    <dimen name="cam_space_15">11dp</dimen>
+    <dimen name="cam_space_16">11.5dp</dimen>
+    <dimen name="cam_space_18">13dp</dimen>
+    <dimen name="cam_space_22">16dp</dimen>
+    <dimen name="cam_space_4">3dp</dimen>
+    <dimen name="cam_space_5">3.5dp</dimen>
+    <dimen name="cam_space_56">40.5dp</dimen>
+    <dimen name="cam_space_6">4.5dp</dimen>
+    <dimen name="cam_space_68">49dp</dimen>
+    <dimen name="cam_space_8">6dp</dimen>
+    <dimen name="cam_space_9">6.5dp</dimen>
+    <dimen name="cam_text_12">8.5sp</dimen>
+    <dimen name="cam_text_13">9.5sp</dimen>
+    <dimen name="cam_text_14">10sp</dimen>
+    <dimen name="cam_text_16">11.5sp</dimen>
+    <dimen name="cam_text_28">20sp</dimen>
+</resources>
